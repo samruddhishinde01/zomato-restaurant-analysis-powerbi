@@ -97,7 +97,7 @@ Users can filter the dashboard using:
 
 ##  Dashboard Preview
 
-![Zomato Restaurant Analysis Dashboard](zomato.png)
+![Zomato Restaurant Analysis Dashboard](zomato1.png)
 
 ---
 
